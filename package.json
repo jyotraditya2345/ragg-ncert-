@@ -1,0 +1,8 @@
+{
+  "name": "beyondchats-fswd-root",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "start": "node scripts/dev.js"
+  }
+}
