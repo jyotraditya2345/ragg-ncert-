@@ -42,5 +42,9 @@ From the project root:
 npm install   # first time only
 npm start     # starts backend + frontend together
 ```
+
+https://github.com/user-attachments/assets/8304cde2-f8d2-4e2f-8807-f531fa7fa45d
+
+
 - Backend: http://localhost:8000
 - Frontend: http://localhost:5173
